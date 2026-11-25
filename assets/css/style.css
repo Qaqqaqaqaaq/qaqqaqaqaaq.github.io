@@ -490,15 +490,6 @@ html[lang="hi"] .hero-right p:first-child::first-letter {
   max-width: 34ch;
 }
 
-.preprint .entry-meta { margin-bottom: 16px; }
-
-.preprint .arxiv-id {
-  font-family: var(--mono);
-  font-size: 0.78rem;
-  letter-spacing: 0.02em;
-  text-transform: none;
-}
-
 /* --------------------------------------------------------------------------
    Maps — plate grid
    -------------------------------------------------------------------------- */
